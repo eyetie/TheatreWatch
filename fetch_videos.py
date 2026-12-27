@@ -22,35 +22,22 @@ YOUTUBE_QUERIES = [
 
 NEGATIVE_KEYWORDS = {"projector", "surround sound", "home theatre", "home theater", "sofa", "soundbar"}
 
-# A London signal on its own is not enough: "West End" also names districts in
-# Cologne and Vancouver and a Pet Shop Boys song, so the weaker signals only
-# count alongside a theatre word.
-LONDON_STRONG = [
-    "west end theatre",
-    "westendtheatre",
-    "west end theater",
-    "london theatre",
-    "londontheatre",
-    "london theater",
-    "londontheater",
-    "theatreland",
-    "off-west end",
-    "off west end",
-    "west end musical",
-    "westendmusical",
-    "west end show",
-]
-
-LONDON_WEAK = [
+# A London mention on its own is not enough: "West End" also names districts in
+# Cologne and Vancouver and a Pet Shop Boys song, and "London" turns up in
+# videos about narrowboats and gasholders. So a video needs a London signal
+# plus a theatre word, or a London venue name.
+LONDON_ANCHORS = [
     "west end",
     "westend",
     "london",
+    "theatreland",
+    "off-west end",
+    "off west end",
 ]
 
-THEATRE_WORDS = (
-    r"theat(?:re|er)|musical|\bstage\b|\bshows?\b|\bcast\b|curtain|matinee"
-    r"|playwright|\bauditions?\b|perform|\bopera\b|ballet|pantomime|\bpanto\b"
-    r"|cabaret|revue"
+THEATRE_ANCHORS = (
+    r"theat(?:re|er)|musical|west end show|westend show|curtain call|matinee"
+    r"|pantomime|\bpanto\b|stage show|playhouse"
 )
 
 # Venues whose names are distinctive enough to stand on their own.
@@ -128,9 +115,9 @@ def _term_re(terms: list[str]) -> re.Pattern:
     )
 
 
-_STRONG_RE = _term_re(LONDON_STRONG + LONDON_VENUES)
-_WEAK_RE = _term_re(LONDON_WEAK)
-_THEATRE_RE = re.compile(THEATRE_WORDS, re.IGNORECASE)
+_VENUE_RE = _term_re(LONDON_VENUES)
+_LONDON_RE = _term_re(LONDON_ANCHORS)
+_THEATRE_RE = re.compile(THEATRE_ANCHORS, re.IGNORECASE)
 
 
 def http_get_json(url: str) -> dict:
@@ -159,9 +146,9 @@ def is_london_theatre(*texts: str) -> bool:
     blob = " ".join(text for text in texts if text).lower()
     if any(bad in blob for bad in NEGATIVE_KEYWORDS):
         return False
-    if _STRONG_RE.search(blob):
+    if _VENUE_RE.search(blob):
         return True
-    return bool(_WEAK_RE.search(blob) and _THEATRE_RE.search(blob))
+    return bool(_LONDON_RE.search(blob) and _THEATRE_RE.search(blob))
 
 
 def calc_velocity(views: int, published_dt: datetime) -> float:
