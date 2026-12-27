@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-27T11:44:45.498081+00:00",
+  "updated_at": "2026-12-27T11:46:51.254026+00:00",
   "window_days": 7,
   "hashtags": [
     "westend",
@@ -17,7 +17,7 @@
       "published_at": "2026-12-23T18:38:33+00:00",
       "views": 1418129,
       "likes": 16873,
-      "views_per_day": 381972.7
+      "views_per_day": 381823.0
     },
     {
       "platform": "YouTube",
@@ -27,27 +27,7 @@
       "published_at": "2026-12-20T18:45:28+00:00",
       "views": 823256,
       "likes": 5243,
-      "views_per_day": 122730.4
-    },
-    {
-      "platform": "YouTube",
-      "title": "Living Off-Grid On The Water: Her London Narrowboat Life",
-      "author": "Alternative House",
-      "url": "https://www.youtube.com/watch?v=z2lj59MiC8Y",
-      "published_at": "2026-12-26T12:45:25+00:00",
-      "views": 80990,
-      "likes": 906,
-      "views_per_day": 84551.6
-    },
-    {
-      "platform": "YouTube",
-      "title": "How Did They Make the First Flat Surface Without a Flat Surface?",
-      "author": "Inked Engineering",
-      "url": "https://www.youtube.com/watch?v=DXHlB4-HcTs",
-      "published_at": "2026-12-24T19:00:07+00:00",
-      "views": 220192,
-      "likes": 1279,
-      "views_per_day": 81623.1
+      "views_per_day": 122703.8
     },
     {
       "platform": "YouTube",
@@ -57,17 +37,7 @@
       "published_at": "2026-12-25T15:20:57+00:00",
       "views": 96024,
       "likes": 1371,
-      "views_per_day": 51908.6
-    },
-    {
-      "platform": "YouTube",
-      "title": "SANTALADON Episode - Week 16 Matchups, Reindeer Games | Fantasy Football 2026 - Ep. 2041",
-      "author": "The Fantasy Footballers",
-      "url": "https://www.youtube.com/watch?v=JEFVxPx6MIs",
-      "published_at": "2026-12-23T19:34:02+00:00",
-      "views": 155088,
-      "likes": 2341,
-      "views_per_day": 42211.0
+      "views_per_day": 51867.8
     },
     {
       "platform": "YouTube",
@@ -77,37 +47,7 @@
       "published_at": "2026-12-20T20:49:58+00:00",
       "views": 187610,
       "likes": 1905,
-      "views_per_day": 28334.0
-    },
-    {
-      "platform": "YouTube",
-      "title": "She Sat There Crying And Nobody Could Help \ud83d\udc94\ud83e\udd3a",
-      "author": "Valorityyy",
-      "url": "https://www.youtube.com/watch?v=KHEmKZ20zLk",
-      "published_at": "2026-12-23T21:58:00+00:00",
-      "views": 58542,
-      "likes": 736,
-      "views_per_day": 16379.3
-    },
-    {
-      "platform": "YouTube",
-      "title": "performance in London",
-      "author": "Tron17",
-      "url": "https://www.youtube.com/watch?v=c3RU3qlQkxI",
-      "published_at": "2026-12-23T06:00:28+00:00",
-      "views": 66800,
-      "likes": 232,
-      "views_per_day": 15758.1
-    },
-    {
-      "platform": "YouTube",
-      "title": "Inside Kate's Beautiful 1880s West London Home at Christmas",
-      "author": "HomeInspire",
-      "url": "https://www.youtube.com/watch?v=UjMsDsb6BW8",
-      "published_at": "2026-12-20T18:00:29+00:00",
-      "views": 81038,
-      "likes": 1007,
-      "views_per_day": 12025.1
+      "views_per_day": 28327.7
     },
     {
       "platform": "YouTube",
@@ -117,17 +57,77 @@
       "published_at": "2026-12-22T08:35:58+00:00",
       "views": 50165,
       "likes": 479,
-      "views_per_day": 9776.6
+      "views_per_day": 9773.9
     },
     {
       "platform": "YouTube",
-      "title": "London Took Apart 3 Giant GASHOLDERS \u2014 Then Rebuilt Them Around 145 Flats",
-      "author": "Britain 2050",
-      "url": "https://www.youtube.com/watch?v=mN6n2zEVwKE",
-      "published_at": "2026-12-22T16:25:09+00:00",
-      "views": 38118,
-      "likes": 235,
-      "views_per_day": 7932.5
+      "title": "How a Wooden Ball Became the Globe Theatre",
+      "author": "TT Built It",
+      "url": "https://www.youtube.com/watch?v=QBlwSesSuJY",
+      "published_at": "2026-12-23T20:12:19+00:00",
+      "views": 27029,
+      "likes": 969,
+      "views_per_day": 7407.3
+    },
+    {
+      "platform": "YouTube",
+      "title": "\ud83c\udf6d \ud83c\udf6d #candystore #heathers #heathersthemusical #heatherchandler #broadway #westend",
+      "author": "lizzy ricks",
+      "url": "https://www.youtube.com/watch?v=sfW1AAUI16Y",
+      "published_at": "2026-12-24T18:10:05+00:00",
+      "views": 19486,
+      "likes": 2132,
+      "views_per_day": 7127.6
+    },
+    {
+      "platform": "YouTube",
+      "title": "The Royal Variety Performance 2026 | Jesus Christ Superstar",
+      "author": "Jesus Christ Superstar",
+      "url": "https://www.youtube.com/watch?v=siM_h50BbTA",
+      "published_at": "2026-12-21T11:45:55+00:00",
+      "views": 41502,
+      "likes": 439,
+      "views_per_day": 6916.2
+    },
+    {
+      "platform": "YouTube",
+      "title": "High School Musical is closing in January, and I\u2019m not ok with that \ud83e\udd72 #london #theatre #hsm",
+      "author": "Kristina Emily",
+      "url": "https://www.youtube.com/watch?v=isA-rnQalqE",
+      "published_at": "2026-12-23T14:48:01+00:00",
+      "views": 14484,
+      "likes": 329,
+      "views_per_day": 3738.6
+    },
+    {
+      "platform": "YouTube",
+      "title": "climbing the National Theatre BILLBOARD (caught by police)",
+      "author": "amithereyet",
+      "url": "https://www.youtube.com/watch?v=t47SyFslHxU",
+      "published_at": "2026-12-25T13:59:56+00:00",
+      "views": 6409,
+      "likes": 130,
+      "views_per_day": 3359.7
+    },
+    {
+      "platform": "YouTube",
+      "title": "Tom Hiddleston & Hayley Atwell | Much Ado About Nothing | Curtain Call #broadway #theatre #marvel",
+      "author": "London Theatre & Live events",
+      "url": "https://www.youtube.com/watch?v=trUAcbKTc6M",
+      "published_at": "2026-12-24T22:14:32+00:00",
+      "views": 7574,
+      "likes": 396,
+      "views_per_day": 2953.8
+    },
+    {
+      "platform": "YouTube",
+      "title": "The Greatest Showman stage musical at the Royal Variety Performance 2026 #Musical #Theatre #London",
+      "author": "WhatsOnStage",
+      "url": "https://www.youtube.com/watch?v=gqpFNNizCGA",
+      "published_at": "2026-12-21T17:39:36+00:00",
+      "views": 14399,
+      "likes": 207,
+      "views_per_day": 2502.0
     }
   ]
 }
