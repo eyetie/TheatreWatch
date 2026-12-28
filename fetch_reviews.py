@@ -41,9 +41,14 @@ TIKTOK_REVIEW_HASHTAGS = [
     "theatrereview",
     "theatrereviews",
     "westendreviews",
-    "londontheatre",
-    "westend",
-    "theatretok",
+    "londontheatrereviews",
+]
+
+# Search is better targeted than a hashtag feed: people who post a review
+# usually say "review" in the caption, not only in the tags.
+TIKTOK_SEARCH_QUERIES = [
+    "west end theatre review",
+    "london theatre review",
 ]
 
 # Critics, blogs and review outlets. A handle that does not exist or has
@@ -59,11 +64,10 @@ TIKTOK_ACCOUNTS = [
     "thesetheatrethoughts",
     "flower.theatre",
     "whatsonstage",
-    "westendwilma",
-    "officiallondontheatre",
 ]
 
-HASHTAG_RESULTS = 8    # TikTok: per hashtag
+HASHTAG_RESULTS = 15   # TikTok: per hashtag
+SEARCH_RESULTS = 12    # TikTok: per search query
 PROFILE_RESULTS = 6    # TikTok: per account
 IG_HASHTAG_RESULTS = 15   # Instagram: per hashtag
 IG_PROFILE_RESULTS = 8    # Instagram: per account
@@ -154,6 +158,7 @@ def fetch_tiktok(token: str) -> tuple[list[dict], int, dict]:
     url = "https://api.apify.com/v2/acts/clockworks~tiktok-scraper/run-sync-get-dataset-items"
     payload = {
         "hashtags": TIKTOK_REVIEW_HASHTAGS,
+        "searchQueries": TIKTOK_SEARCH_QUERIES,
         "profiles": TIKTOK_ACCOUNTS,
         "resultsPerPage": HASHTAG_RESULTS,
         "profileScrapeSections": ["videos"],
@@ -341,6 +346,7 @@ def main() -> None:
         "instagram_hashtags": IG_REVIEW_HASHTAGS,
         "instagram_accounts": INSTAGRAM_ACCOUNTS,
         "tiktok_accounts": TIKTOK_ACCOUNTS,
+        "tiktok_searches": TIKTOK_SEARCH_QUERIES,
         "scanned": scanned,
         "drops": drops,
         "counts": counts,
