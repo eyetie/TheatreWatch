@@ -1,0 +1,75 @@
+{
+  "updated_at": "2026-12-28T15:04:48.872626+00:00",
+  "window_days": 7,
+  "cutoff": "2026-12-21T15:04:48.872626+00:00",
+  "hashtags": [
+    "theatrereview",
+    "theatrereviews",
+    "westendreviews",
+    "londontheatrereviews",
+    "londontheatre",
+    "westend"
+  ],
+  "instagram_accounts": [
+    "westendmusicalsuk",
+    "westendwilma",
+    "londontheatre1",
+    "whatsonstage",
+    "broadwayworlduk",
+    "mytheatremates"
+  ],
+  "tiktok_accounts": [
+    "thesetheatrethoughts",
+    "flower.theatre",
+    "whatsonstage",
+    "westendwilma",
+    "officiallondontheatre"
+  ],
+  "scanned": {
+    "TikTok": 110,
+    "Instagram": 27
+  },
+  "counts": {
+    "total": 3,
+    "TikTok": 3,
+    "Instagram": 0,
+    "explicit": 3,
+    "opinion": 0
+  },
+  "errors": [],
+  "reviews": [
+    {
+      "platform": "TikTok",
+      "title": "My theatre unwrapped, my year in review. How many things and what was the quality spread of UK theatre this year? Obviously these are deeply subjective ratings ",
+      "author": "andrewtalkstheatre",
+      "url": "https://www.tiktok.com/@andrewtalkstheatre/video/7723613129761901857",
+      "published_at": "2026-12-26T14:03:43+00:00",
+      "views": 2052,
+      "likes": 177,
+      "views_per_day": 1004.7,
+      "signal": "review"
+    },
+    {
+      "platform": "TikTok",
+      "title": "The Lives of Others at the Adelphi Theatre, West End: an honest London theatre review. I went for Keira Knightley, noticed Benedict Bridgerton, and left talking",
+      "author": "betweenthelines.read",
+      "url": "https://www.tiktok.com/@betweenthelines.read/video/7723595233333759265",
+      "published_at": "2026-12-26T12:54:19+00:00",
+      "views": 283,
+      "likes": 5,
+      "views_per_day": 135.4,
+      "signal": "review"
+    },
+    {
+      "platform": "TikTok",
+      "title": "It was INCREDIBLE \u2764\ufe0f \n\n@Moulin Rouge! The Musical UK #moulinrougemusical #moulinrougethemusical #review #london #londontheatre ",
+      "author": "kaoutarbarhmii",
+      "url": "https://www.tiktok.com/@kaoutarbarhmii/video/7721843959454076199",
+      "published_at": "2026-12-21T19:38:26+00:00",
+      "views": 939,
+      "likes": 36,
+      "views_per_day": 137.9,
+      "signal": "review"
+    }
+  ]
+}

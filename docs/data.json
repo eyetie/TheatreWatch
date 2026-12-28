@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-27T11:46:51.254026+00:00",
+  "updated_at": "2026-12-28T15:03:51.969028+00:00",
   "window_days": 7,
   "hashtags": [
     "westend",
@@ -10,24 +10,64 @@
   "errors": [],
   "videos": [
     {
+      "platform": "Instagram",
+      "title": "That aunt at the family function \ud83d\ude2c\n\nAndrew Scott brings multiple characters to life in Simon Stephen's radical Chekhov adaptation, captured ",
+      "author": "nationaltheatre",
+      "url": "https://www.instagram.com/p/DhdhXIjs8AL/",
+      "published_at": "2026-12-27T18:01:01+00:00",
+      "views": 289737,
+      "likes": 15851,
+      "views_per_day": 330380.8
+    },
+    {
       "platform": "YouTube",
       "title": "Emilia\u2019s final bow as little Eleven \ud83e\udd79\ud83e\udd79",
       "author": "#1 Matilda fan ",
       "url": "https://www.youtube.com/watch?v=avMVF6b88Mk",
       "published_at": "2026-12-23T18:38:33+00:00",
-      "views": 1418129,
-      "likes": 16873,
-      "views_per_day": 381823.0
+      "views": 1521315,
+      "likes": 17871,
+      "views_per_day": 313614.1
     },
     {
       "platform": "YouTube",
-      "title": "The Greatest Showman The Musical - The Greatest Show | Royal Variety Performance 2026 @DisneyUK",
-      "author": "Disney UK",
-      "url": "https://www.youtube.com/watch?v=cIJvPDx3z5c",
-      "published_at": "2026-12-20T18:45:28+00:00",
-      "views": 823256,
-      "likes": 5243,
-      "views_per_day": 122703.8
+      "title": "Every show stop I\u2019ve experienced in theatre \ud83e\udee3",
+      "author": "#1 Matilda fan ",
+      "url": "https://www.youtube.com/watch?v=S8B9ZEqy6IU",
+      "published_at": "2026-12-27T22:39:27+00:00",
+      "views": 66896,
+      "likes": 2040,
+      "views_per_day": 97855.2
+    },
+    {
+      "platform": "Instagram",
+      "title": "The Lives of Others | Adelphi Theatre\nI just had to see it again.\nA story about the possibility of human goodness inside a system of state c",
+      "author": "stagetoast",
+      "url": "https://www.instagram.com/p/DhRRYtnsB7Y/",
+      "published_at": "2026-12-22T23:52:27+00:00",
+      "views": 507601,
+      "likes": 6598,
+      "views_per_day": 90113.2
+    },
+    {
+      "platform": "TikTok",
+      "title": "lots of exciting theatre coming your way in 2027, what show are you most looking forward to see in the new year? #broadway #offbroadway #wes",
+      "author": "malcs_creative",
+      "url": "https://www.tiktok.com/@malcs_creative/video/7724098536593198350",
+      "published_at": "2026-12-27T21:27:28+00:00",
+      "views": 43300,
+      "likes": 3733,
+      "views_per_day": 59023.1
+    },
+    {
+      "platform": "TikTok",
+      "title": "the earth needs art! \ud83c\udfad\u2728\n\nfeaturing west end, touring and regional musicals here\n\ud83d\udda4 phantom of the opera with jordan donica & beatrice penny t",
+      "author": "stageyrebecca",
+      "url": "https://www.tiktok.com/@stageyrebecca/video/7724137260035116321",
+      "published_at": "2026-12-27T23:57:42+00:00",
+      "views": 22800,
+      "likes": 5023,
+      "views_per_day": 36231.8
     },
     {
       "platform": "YouTube",
@@ -35,19 +75,109 @@
       "author": "#1 Matilda fan ",
       "url": "https://www.youtube.com/watch?v=GghOeT_bkJ8",
       "published_at": "2026-12-25T15:20:57+00:00",
-      "views": 96024,
-      "likes": 1371,
-      "views_per_day": 51867.8
+      "views": 99933,
+      "likes": 1429,
+      "views_per_day": 33443.3
     },
     {
       "platform": "YouTube",
-      "title": "The Wizard and I | Royal Variety Performance 2026 | Idina Menzel and Stephen Schwartz",
-      "author": "Wicked The Musical UK",
-      "url": "https://www.youtube.com/watch?v=_ji1vz9JKbY",
-      "published_at": "2026-12-20T20:49:58+00:00",
-      "views": 187610,
-      "likes": 1905,
-      "views_per_day": 28327.7
+      "title": "You Just Joined The Heathers\u2026 Big Mistake \ud83d\ude33 #musicallore #shorts",
+      "author": "Vault of Lore \ud83d\udddd\ufe0f",
+      "url": "https://www.youtube.com/watch?v=s1AJHdlIDCY",
+      "published_at": "2026-12-25T10:01:17+00:00",
+      "views": 102776,
+      "likes": 10474,
+      "views_per_day": 32016.2
+    },
+    {
+      "platform": "TikTok",
+      "title": "#thegreatestshowman #samanthabarks #westend #theatreroyaldrurylane ",
+      "author": "soundsofswift",
+      "url": "https://www.tiktok.com/@soundsofswift/video/7721781243343375649",
+      "published_at": "2026-12-21T15:35:06+00:00",
+      "views": 163200,
+      "likes": 18100,
+      "views_per_day": 23386.8
+    },
+    {
+      "platform": "YouTube",
+      "title": "Pinocchio musical in London \ud83e\udd25\ud83c\udfad\u2728",
+      "author": "London Edition",
+      "url": "https://www.youtube.com/watch?v=i9wjy333EDs",
+      "published_at": "2026-12-28T11:01:29+00:00",
+      "views": 5488,
+      "likes": 46,
+      "views_per_day": 21952.0
+    },
+    {
+      "platform": "TikTok",
+      "title": "Oh to be 8 again \u2764\ufe0f\n\nWhat it\u2019s all about \ud83e\udd79\n\n#mygirl #highschoolmusical #westend #onstage #girlsday ",
+      "author": "lauren.bowes",
+      "url": "https://www.tiktok.com/@lauren.bowes/video/7724320550226529575",
+      "published_at": "2026-12-28T11:48:56+00:00",
+      "views": 5124,
+      "likes": 422,
+      "views_per_day": 20496.0
+    },
+    {
+      "platform": "Instagram",
+      "title": "I've tried several times to write a review, but I just can't seem to put all my feelings and emotions into words!\n\nAn absolutely incredible ",
+      "author": "lazareva_create",
+      "url": "https://www.instagram.com/p/DhVtNELgvdg/",
+      "published_at": "2026-12-24T17:10:01+00:00",
+      "views": 0,
+      "likes": 6388,
+      "views_per_day": 16327.6
+    },
+    {
+      "platform": "TikTok",
+      "title": "these girls are such a talented bunch!!\n#musicaltheatre #matildathemusical #matilda #westend #broadway ",
+      "author": ".westendtheatre",
+      "url": "https://www.tiktok.com/@.westendtheatre/video/7723976635984203047",
+      "published_at": "2026-12-27T13:34:22+00:00",
+      "views": 16700,
+      "likes": 732,
+      "views_per_day": 15722.8
+    },
+    {
+      "platform": "TikTok",
+      "title": "Desmonda Cathabel (Eurydice in Hadestown, Princess Jasmine in Disney's Aladdin, and Mary Magdalene in Jesus Christ Superstar) shares her go-",
+      "author": "businessofshowbusiness",
+      "url": "https://www.tiktok.com/@businessofshowbusiness/video/7724279750574820647",
+      "published_at": "2026-12-28T09:10:44+00:00",
+      "views": 3035,
+      "likes": 206,
+      "views_per_day": 12140.0
+    },
+    {
+      "platform": "YouTube",
+      "title": "Rep: Frankie Valli died of pneumonia at 92",
+      "author": "AP Archive",
+      "url": "https://www.youtube.com/watch?v=3EvgukHQceM",
+      "published_at": "2026-12-26T22:05:30+00:00",
+      "views": 16069,
+      "likes": 29,
+      "views_per_day": 9412.5
+    },
+    {
+      "platform": "TikTok",
+      "title": "ari obviiiiiiii \ud83d\ude0d\ud83d\ude0d\ud83d\ude0d\ud83d\udc98\ud83d\udc98\ud83d\udc98\ud83d\udc98\ud83d\udc8c\ud83d\udc8c\ud83d\udc8c @gabriela emilia \ud83d\udc8b my bae xxxxx #moulinrougemusical #viral #dancers #westend #fyp ",
+      "author": "kalilasorayaa",
+      "url": "https://www.tiktok.com/@kalilasorayaa/video/7724359715366472999",
+      "published_at": "2026-12-28T14:20:52+00:00",
+      "views": 2250,
+      "likes": 338,
+      "views_per_day": 9000.0
+    },
+    {
+      "platform": "TikTok",
+      "title": "MORE new West End musicals coming to London in 2027 \ud83c\udfad\u2728 \n\nThis is Part Two because I got in trouble not mentioning these gems in part one! (A",
+      "author": "helenwritesuk",
+      "url": "https://www.tiktok.com/@helenwritesuk/video/7724018199968238881",
+      "published_at": "2026-12-27T16:15:39+00:00",
+      "views": 7988,
+      "likes": 350,
+      "views_per_day": 8407.1
     },
     {
       "platform": "YouTube",
@@ -55,9 +185,9 @@
       "author": "WhatsOnStage",
       "url": "https://www.youtube.com/watch?v=WN6NZGdQ8_4",
       "published_at": "2026-12-22T08:35:58+00:00",
-      "views": 50165,
-      "likes": 479,
-      "views_per_day": 9773.9
+      "views": 50978,
+      "likes": 484,
+      "views_per_day": 8131.3
     },
     {
       "platform": "YouTube",
@@ -65,9 +195,9 @@
       "author": "TT Built It",
       "url": "https://www.youtube.com/watch?v=QBlwSesSuJY",
       "published_at": "2026-12-23T20:12:19+00:00",
-      "views": 27029,
-      "likes": 969,
-      "views_per_day": 7407.3
+      "views": 28346,
+      "likes": 981,
+      "views_per_day": 5922.9
     },
     {
       "platform": "YouTube",
@@ -75,19 +205,39 @@
       "author": "lizzy ricks",
       "url": "https://www.youtube.com/watch?v=sfW1AAUI16Y",
       "published_at": "2026-12-24T18:10:05+00:00",
-      "views": 19486,
-      "likes": 2132,
-      "views_per_day": 7127.6
+      "views": 22523,
+      "likes": 2431,
+      "views_per_day": 5818.9
     },
     {
-      "platform": "YouTube",
-      "title": "The Royal Variety Performance 2026 | Jesus Christ Superstar",
-      "author": "Jesus Christ Superstar",
-      "url": "https://www.youtube.com/watch?v=siM_h50BbTA",
-      "published_at": "2026-12-21T11:45:55+00:00",
-      "views": 41502,
-      "likes": 439,
-      "views_per_day": 6916.2
+      "platform": "Instagram",
+      "title": "Christmas bells are ringing! \u2018RENT\u2019 continues its run at the Tom Stoppard Theatre \u2013 book tickets at the link in bio and on stories. \n\n#RENT ",
+      "author": "londontheatre.co.uk",
+      "url": "https://www.instagram.com/p/DhU97SSIlK9/",
+      "published_at": "2026-12-24T10:18:50+00:00",
+      "views": 0,
+      "likes": 2433,
+      "views_per_day": 5795.7
+    },
+    {
+      "platform": "TikTok",
+      "title": "That\u2019s Tuesday 29th December. #onedaymusical #oneday #takeover #westend #theatre @onedaymusicaluk ",
+      "author": "danbuckleyactor",
+      "url": "https://www.tiktok.com/@danbuckleyactor/video/7724337574591876391",
+      "published_at": "2026-12-28T12:54:56+00:00",
+      "views": 1089,
+      "likes": 126,
+      "views_per_day": 4356.0
+    },
+    {
+      "platform": "Instagram",
+      "title": "Take a look at what London theatre shows are coming up in 2027. \n\nThere are big new musicals on the way, including Billy Elliot back at the ",
+      "author": "westendwilma",
+      "url": "https://www.instagram.com/p/DhaYYyAJVDT/",
+      "published_at": "2026-12-26T12:44:03+00:00",
+      "views": 0,
+      "likes": 698,
+      "views_per_day": 3328.4
     },
     {
       "platform": "YouTube",
@@ -95,9 +245,19 @@
       "author": "Kristina Emily",
       "url": "https://www.youtube.com/watch?v=isA-rnQalqE",
       "published_at": "2026-12-23T14:48:01+00:00",
-      "views": 14484,
-      "likes": 329,
-      "views_per_day": 3738.6
+      "views": 15165,
+      "likes": 336,
+      "views_per_day": 3026.3
+    },
+    {
+      "platform": "TikTok",
+      "title": "here for the cast of Beetlejuice\u2019s reaction behind Hannah too <3 \ud83e\udeb2 this is your reminder that Beetlejuice London closes next week \u203c\ufe0f\n\n#theat",
+      "author": "seasonsoftheatre",
+      "url": "https://www.tiktok.com/@seasonsoftheatre/video/7723715500152229159",
+      "published_at": "2026-12-26T20:40:59+00:00",
+      "views": 5323,
+      "likes": 840,
+      "views_per_day": 3014.3
     },
     {
       "platform": "YouTube",
@@ -105,19 +265,29 @@
       "author": "amithereyet",
       "url": "https://www.youtube.com/watch?v=t47SyFslHxU",
       "published_at": "2026-12-25T13:59:56+00:00",
-      "views": 6409,
-      "likes": 130,
-      "views_per_day": 3359.7
+      "views": 8536,
+      "likes": 158,
+      "views_per_day": 2803.8
     },
     {
-      "platform": "YouTube",
-      "title": "Tom Hiddleston & Hayley Atwell | Much Ado About Nothing | Curtain Call #broadway #theatre #marvel",
-      "author": "London Theatre & Live events",
-      "url": "https://www.youtube.com/watch?v=trUAcbKTc6M",
-      "published_at": "2026-12-24T22:14:32+00:00",
-      "views": 7574,
-      "likes": 396,
-      "views_per_day": 2953.8
+      "platform": "TikTok",
+      "title": "The inaugural AndrewTalksTheatre awards celebrate the best play of the year, we discuss Monument, Welcome To Pemfort, CARE, The Oresteia and",
+      "author": "andrewtalkstheatre",
+      "url": "https://www.tiktok.com/@andrewtalkstheatre/video/7724266761050262817",
+      "published_at": "2026-12-28T08:20:24+00:00",
+      "views": 767,
+      "likes": 93,
+      "views_per_day": 2737.5
+    },
+    {
+      "platform": "TikTok",
+      "title": "Nezaboravno West End iskutvo mjuzikla u Londonu \ud83c\udfad\n\nBaka i ja obo\u017eavamo oti\u0107i u kazali\u0161te, na dobru komediju, balet, operu ili operetu. Ali n",
+      "author": "brziputopis",
+      "url": "https://www.tiktok.com/@brziputopis/video/7722785400476962081",
+      "published_at": "2026-12-24T08:31:43+00:00",
+      "views": 10600,
+      "likes": 683,
+      "views_per_day": 2481.1
     },
     {
       "platform": "YouTube",
@@ -125,9 +295,39 @@
       "author": "WhatsOnStage",
       "url": "https://www.youtube.com/watch?v=gqpFNNizCGA",
       "published_at": "2026-12-21T17:39:36+00:00",
-      "views": 14399,
-      "likes": 207,
-      "views_per_day": 2502.0
+      "views": 15524,
+      "likes": 219,
+      "views_per_day": 2252.5
+    },
+    {
+      "platform": "Instagram",
+      "title": "Nabbed these tickets yesterday as part of @todaytix Boxing Day sale. Amazing seats and a lovely discount too. The show surprised me- super f",
+      "author": "theatre_diaries_uk",
+      "url": "https://www.instagram.com/p/DheHCpUxe-K/",
+      "published_at": "2026-12-27T23:31:46+00:00",
+      "views": 1389,
+      "likes": 85,
+      "views_per_day": 2145.9
+    },
+    {
+      "platform": "Instagram",
+      "title": "my top 5 plays of 2026! \n\ni\u2019ve already posted all my fav shows of the year, but just in case you preferred a yappy video about it - here you",
+      "author": "letterstojuly",
+      "url": "https://www.instagram.com/p/DhftmqXAusO/",
+      "published_at": "2026-12-28T14:29:03+00:00",
+      "views": 395,
+      "likes": 26,
+      "views_per_day": 1580.0
+    },
+    {
+      "platform": "Instagram",
+      "title": "Ein gro\u00dfartiges Erlebnis \u2013 und eine ebenso gro\u00dfartige Stimme! \u2728\ud83c\udfb6\n\nBei West End LIVE begeistert die talentierte Ai Ninomiya gemeinsam mit der",
+      "author": "nikisfotowelten__",
+      "url": "https://www.instagram.com/p/DhfTuPrKg1f/",
+      "published_at": "2026-12-28T10:52:21+00:00",
+      "views": 175,
+      "likes": -1,
+      "views_per_day": 700.0
     }
   ]
 }
