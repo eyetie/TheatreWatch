@@ -1,14 +1,12 @@
 {
-  "updated_at": "2026-12-28T15:12:23.251632+00:00",
+  "updated_at": "2026-12-28T15:18:09.579425+00:00",
   "window_days": 7,
-  "cutoff": "2026-12-21T15:12:23.251632+00:00",
+  "cutoff": "2026-12-21T15:18:09.579425+00:00",
   "hashtags": [
     "theatrereview",
     "theatrereviews",
     "westendreviews",
-    "londontheatre",
-    "westend",
-    "theatretok"
+    "londontheatrereviews"
   ],
   "instagram_hashtags": [
     "theatrereview",
@@ -25,20 +23,22 @@
   "tiktok_accounts": [
     "thesetheatrethoughts",
     "flower.theatre",
-    "whatsonstage",
-    "westendwilma",
-    "officiallondontheatre"
+    "whatsonstage"
+  ],
+  "tiktok_searches": [
+    "west end theatre review",
+    "london theatre review"
   ],
   "scanned": {
-    "TikTok": 88,
+    "TikTok": 135,
     "Instagram": 75
   },
   "drops": {
     "TikTok": {
-      "not_london_theatre": 46,
-      "not_review": 30,
-      "too_old": 8,
-      "duplicate": 4
+      "not_london_theatre": 56,
+      "not_review": 40,
+      "too_old": 24,
+      "duplicate": 12
     },
     "Instagram": {
       "not_london_theatre": 34,
@@ -48,10 +48,10 @@
     }
   },
   "counts": {
-    "total": 1,
-    "TikTok": 0,
+    "total": 4,
+    "TikTok": 3,
     "Instagram": 1,
-    "explicit": 1,
+    "explicit": 4,
     "opinion": 0
   },
   "errors": [],
@@ -65,6 +65,39 @@
       "views": 0,
       "likes": 0,
       "views_per_day": 0.0,
+      "signal": "review"
+    },
+    {
+      "platform": "TikTok",
+      "title": "Posted on main: @\ud83c\udfad Theatre Reviews \ud83c\udfad \nThe Choir of Man, West End, 27/12/2026 matinee performance\n\u2605\u2605\u2605\u2605\u2606\nView from Row F, Seat 14\n\nStarring Gustav Melbardis, Oluw",
+      "author": "theatrefourlife",
+      "url": "https://www.tiktok.com/@theatrefourlife/video/7724330819728231713",
+      "published_at": "2026-12-28T12:28:48+00:00",
+      "views": 520,
+      "likes": 14,
+      "views_per_day": 2080.0,
+      "signal": "review"
+    },
+    {
+      "platform": "TikTok",
+      "title": "The Lives of Others at the Adelphi Theatre, West End: an honest London theatre review. I went for Keira Knightley, noticed Benedict Bridgerton, and left talking",
+      "author": "betweenthelines.read",
+      "url": "https://www.tiktok.com/@betweenthelines.read/video/7723595233333759265",
+      "published_at": "2026-12-26T12:54:19+00:00",
+      "views": 283,
+      "likes": 5,
+      "views_per_day": 134.8,
+      "signal": "review"
+    },
+    {
+      "platform": "TikTok",
+      "title": "It was INCREDIBLE \u2764\ufe0f \n\n@Moulin Rouge! The Musical UK #moulinrougemusical #moulinrougethemusical #review #london #londontheatre ",
+      "author": "kaoutarbarhmii",
+      "url": "https://www.tiktok.com/@kaoutarbarhmii/video/7721843959454076199",
+      "published_at": "2026-12-21T19:38:26+00:00",
+      "views": 941,
+      "likes": 36,
+      "views_per_day": 138.0,
       "signal": "review"
     }
   ]
