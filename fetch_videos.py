@@ -103,7 +103,7 @@ SEARCH_RESULTS_PER_QUERY = 25
 # Apify is billed per result on the free $5/month credit and a month can hold
 # five Mondays, so the paid pulls stay small. YouTube is free, so it is not
 # trimmed. The page shows at most MAX_PER_PLATFORM per platform either way.
-APIFY_RESULTS_PER_SOURCE = 15
+APIFY_RESULTS_PER_SOURCE = 12
 
 NOW = datetime.now(timezone.utc)
 CUTOFF = NOW - timedelta(days=DAYS_BACK)
