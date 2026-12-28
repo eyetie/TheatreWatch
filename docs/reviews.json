@@ -1,22 +1,26 @@
 {
-  "updated_at": "2026-12-28T15:04:48.872626+00:00",
+  "updated_at": "2026-12-28T15:12:23.251632+00:00",
   "window_days": 7,
-  "cutoff": "2026-12-21T15:04:48.872626+00:00",
+  "cutoff": "2026-12-21T15:12:23.251632+00:00",
   "hashtags": [
     "theatrereview",
     "theatrereviews",
     "westendreviews",
-    "londontheatrereviews",
     "londontheatre",
-    "westend"
+    "westend",
+    "theatretok"
+  ],
+  "instagram_hashtags": [
+    "theatrereview",
+    "theatrereviews",
+    "westendreviews",
+    "londontheatrereviews"
   ],
   "instagram_accounts": [
     "westendmusicalsuk",
     "westendwilma",
     "londontheatre1",
-    "whatsonstage",
-    "broadwayworlduk",
-    "mytheatremates"
+    "whatsonstage"
   ],
   "tiktok_accounts": [
     "thesetheatrethoughts",
@@ -26,49 +30,41 @@
     "officiallondontheatre"
   ],
   "scanned": {
-    "TikTok": 110,
-    "Instagram": 27
+    "TikTok": 88,
+    "Instagram": 75
+  },
+  "drops": {
+    "TikTok": {
+      "not_london_theatre": 46,
+      "not_review": 30,
+      "too_old": 8,
+      "duplicate": 4
+    },
+    "Instagram": {
+      "not_london_theatre": 34,
+      "not_review": 26,
+      "too_old": 13,
+      "duplicate": 1
+    }
   },
   "counts": {
-    "total": 3,
-    "TikTok": 3,
-    "Instagram": 0,
-    "explicit": 3,
+    "total": 1,
+    "TikTok": 0,
+    "Instagram": 1,
+    "explicit": 1,
     "opinion": 0
   },
   "errors": [],
   "reviews": [
     {
-      "platform": "TikTok",
-      "title": "My theatre unwrapped, my year in review. How many things and what was the quality spread of UK theatre this year? Obviously these are deeply subjective ratings ",
-      "author": "andrewtalkstheatre",
-      "url": "https://www.tiktok.com/@andrewtalkstheatre/video/7723613129761901857",
-      "published_at": "2026-12-26T14:03:43+00:00",
-      "views": 2052,
-      "likes": 177,
-      "views_per_day": 1004.7,
-      "signal": "review"
-    },
-    {
-      "platform": "TikTok",
-      "title": "The Lives of Others at the Adelphi Theatre, West End: an honest London theatre review. I went for Keira Knightley, noticed Benedict Bridgerton, and left talking",
-      "author": "betweenthelines.read",
-      "url": "https://www.tiktok.com/@betweenthelines.read/video/7723595233333759265",
-      "published_at": "2026-12-26T12:54:19+00:00",
-      "views": 283,
-      "likes": 5,
-      "views_per_day": 135.4,
-      "signal": "review"
-    },
-    {
-      "platform": "TikTok",
-      "title": "It was INCREDIBLE \u2764\ufe0f \n\n@Moulin Rouge! The Musical UK #moulinrougemusical #moulinrougethemusical #review #london #londontheatre ",
-      "author": "kaoutarbarhmii",
-      "url": "https://www.tiktok.com/@kaoutarbarhmii/video/7721843959454076199",
-      "published_at": "2026-12-21T19:38:26+00:00",
-      "views": 939,
-      "likes": 36,
-      "views_per_day": 137.9,
+      "platform": "Instagram",
+      "title": "London has some of the best theatre in the world but so many people miss out because they think tickets are out of their budget! Here are some of my top tips fo",
+      "author": "unmissabletheatre",
+      "url": "https://www.instagram.com/p/Dhfs340onFP/",
+      "published_at": "2026-12-28T14:20:21+00:00",
+      "views": 0,
+      "likes": 0,
+      "views_per_day": 0.0,
       "signal": "review"
     }
   ]
