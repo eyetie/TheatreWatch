@@ -100,6 +100,10 @@ LONDON_VENUES = [
 DAYS_BACK = 7
 MAX_PER_PLATFORM = 12
 SEARCH_RESULTS_PER_QUERY = 25
+# Apify is billed per result on the free $5/month credit and a month can hold
+# five Mondays, so the paid pulls stay small. YouTube is free, so it is not
+# trimmed. The page shows at most MAX_PER_PLATFORM per platform either way.
+APIFY_RESULTS_PER_SOURCE = 15
 
 NOW = datetime.now(timezone.utc)
 CUTOFF = NOW - timedelta(days=DAYS_BACK)
@@ -235,7 +239,7 @@ def fetch_tiktok_apify(token: str) -> list[dict]:
     url = "https://api.apify.com/v2/acts/clockworks~tiktok-hashtag-scraper/run-sync-get-dataset-items"
     payload = {
         "hashtags": HASHTAGS,
-        "resultsPerPage": 40,
+        "resultsPerPage": APIFY_RESULTS_PER_SOURCE,
         "shouldDownloadVideos": False,
     }
     items = http_post_json(url, payload, token)
@@ -276,7 +280,7 @@ def fetch_instagram_apify(token: str) -> list[dict]:
     payload = {
         "hashtags": HASHTAGS,
         "resultsType": "reels",
-        "resultsLimit": 40,
+        "resultsLimit": APIFY_RESULTS_PER_SOURCE,
     }
     items = http_post_json(url, payload, token)
     results = []
