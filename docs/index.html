@@ -3,58 +3,115 @@
 <head>
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
-  <title>Theatre Video Radar (Last 7 Days)</title>
+  <title>Theatre Radar (Last 7 Days)</title>
   <style>
-    :root { --bg:#0f1115; --card:#171a21; --text:#eef1f6; --muted:#9aa3b2; --accent:#e85d75; --border:#262b36; }
+    :root { --bg:#0f1115; --card:#171a21; --text:#eef1f6; --muted:#9aa3b2; --accent:#e85d75; --accent2:#59c3a7; --border:#262b36; }
     * { box-sizing: border-box; }
     body { margin:0; font-family: system-ui, -apple-system, sans-serif; background:var(--bg); color:var(--text); padding:24px 16px 48px; }
     main { max-width:980px; margin:0 auto; }
-    header { display:flex; flex-wrap:wrap; justify-content:space-between; align-items:baseline; gap:8px; margin-bottom:20px; }
+    header { display:flex; flex-wrap:wrap; justify-content:space-between; align-items:baseline; gap:8px; margin-bottom:14px; }
     h1 { margin:0; font-size:1.5rem; letter-spacing:-0.02em; }
     .meta { color:var(--muted); font-size:0.88rem; }
-    .controls { display:flex; flex-wrap:wrap; gap:8px; margin-bottom:18px; }
+    .tabs { display:flex; gap:6px; border-bottom:1px solid var(--border); margin-bottom:18px; }
+    .tabs button { background:none; border:none; border-bottom:2px solid transparent; border-radius:0; color:var(--muted); padding:10px 4px; margin-right:16px; font-size:0.95rem; font-weight:600; }
+    .tabs button.active { color:var(--text); border-bottom-color:var(--accent); }
+    .controls { display:flex; flex-wrap:wrap; align-items:center; gap:8px; margin-bottom:18px; }
     button, select { background:var(--card); color:var(--text); border:1px solid var(--border); border-radius:8px; padding:8px 12px; font-size:0.9rem; cursor:pointer; }
     button.active { border-color:var(--accent); color:var(--accent); }
+    label.toggle { display:inline-flex; align-items:center; gap:6px; font-size:0.88rem; color:var(--muted); }
     .grid { display:grid; grid-template-columns:repeat(auto-fill, minmax(280px, 1fr)); gap:14px; }
     .card { background:var(--card); border:1px solid var(--border); border-radius:12px; padding:14px; display:flex; flex-direction:column; gap:10px; }
     .badge { font-size:0.72rem; text-transform:uppercase; letter-spacing:0.06em; color:var(--accent); font-weight:700; }
-    .title { margin:0; font-size:0.98rem; line-height:1.35; display:-webkit-box; -webkit-line-clamp:3; -webkit-box-orient:vertical; overflow:hidden; }
+    .badge .tag { color:var(--accent2); margin-left:6px; }
+    .title { margin:0; font-size:0.98rem; line-height:1.35; display:-webkit-box; -webkit-line-clamp:4; -webkit-box-orient:vertical; overflow:hidden; white-space:pre-wrap; }
     .stats { display:flex; flex-wrap:wrap; gap:10px; color:var(--muted); font-size:0.82rem; margin-top:auto; }
     a { color:var(--text); text-decoration:none; font-weight:600; font-size:0.88rem; border-top:1px solid var(--border); padding-top:8px; }
     a:hover { color:var(--accent); }
     .warn { background:#2a1c20; border:1px solid #632f3a; padding:10px 12px; border-radius:8px; margin-bottom:16px; font-size:0.85rem; color:#f4bcc7; }
+    .empty { color:var(--muted); font-size:0.9rem; }
+    [hidden] { display:none !important; }
   </style>
 </head>
 <body>
   <main>
     <header>
-      <h1>Theatre Video Radar</h1>
+      <h1>Theatre Radar</h1>
       <div class="meta" id="updated">Loading latest 7-day snapshot...</div>
     </header>
 
-    <div id="errors"></div>
+    <nav class="tabs">
+      <button data-view="videos" class="active">Videos</button>
+      <button data-view="reviews">Reviews</button>
+    </nav>
 
-    <div class="controls">
-      <button class="active" data-platform="All">All</button>
-      <button data-platform="YouTube">YouTube</button>
-      <button data-platform="TikTok">TikTok</button>
-      <button data-platform="Instagram">Instagram</button>
-      <select id="sort" style="margin-left:auto">
-        <option value="views_per_day">Sort: Views / Day</option>
-        <option value="views">Sort: Total Views</option>
-        <option value="published_at">Sort: Newest</option>
-      </select>
-    </div>
+    <section id="view-videos">
+      <div id="errors"></div>
+      <div class="controls">
+        <button class="active" data-platform="All">All</button>
+        <button data-platform="YouTube">YouTube</button>
+        <button data-platform="TikTok">TikTok</button>
+        <button data-platform="Instagram">Instagram</button>
+        <select id="sort" style="margin-left:auto">
+          <option value="views_per_day">Sort: Views / Day</option>
+          <option value="views">Sort: Total Views</option>
+          <option value="published_at">Sort: Newest</option>
+        </select>
+      </div>
+      <section class="grid" id="grid"></section>
+    </section>
 
-    <section class="grid" id="grid"></section>
+    <section id="view-reviews" hidden>
+      <div id="rerrors"></div>
+      <div class="controls">
+        <button class="active" data-rplatform="All">All</button>
+        <button data-rplatform="TikTok">TikTok</button>
+        <button data-rplatform="Instagram">Instagram</button>
+        <label class="toggle"><input type="checkbox" id="reviewsOnly" checked /> Review posts only</label>
+        <select id="rsort" style="margin-left:auto">
+          <option value="published_at">Sort: Newest</option>
+          <option value="likes">Sort: Likes</option>
+          <option value="views">Sort: Views</option>
+        </select>
+      </div>
+      <section class="grid" id="rgrid"></section>
+    </section>
   </main>
 
   <script>
-    let allVideos = [];
-    let currentPlatform = "All";
     const fmt = (n) => new Intl.NumberFormat("en-GB").format(Math.round(n || 0));
 
-    function render() {
+    function element(tag, className, text) {
+      const el = document.createElement(tag);
+      if (className) el.className = className;
+      if (text !== undefined) el.textContent = text;
+      return el;
+    }
+
+    function safeLink(url, label) {
+      try {
+        const parsed = new URL(url);
+        if (parsed.protocol !== "https:") return null;
+        const link = element("a", "", label);
+        link.href = parsed.href;
+        link.target = "_blank";
+        link.rel = "noopener noreferrer";
+        return link;
+      } catch {
+        return null;
+      }
+    }
+
+    function showWarnings(target, errors) {
+      if (!errors || !errors.length) return;
+      const warning = element("div", "warn", `Partial run warnings: ${errors.join(" | ")}`);
+      document.getElementById(target).replaceChildren(warning);
+    }
+
+    // ---- Videos -------------------------------------------------------
+    let allVideos = [];
+    let currentPlatform = "All";
+
+    function renderVideos() {
       const sortKey = document.getElementById("sort").value;
       const items = allVideos
         .filter(v => currentPlatform === "All" || v.platform === currentPlatform)
@@ -64,21 +121,16 @@
 
       const grid = document.getElementById("grid");
       if (!items.length) {
-        grid.innerHTML = `<p class="meta">No videos found for this filter yet.</p>`;
+        grid.replaceChildren(element("p", "empty", "No videos found for this filter yet."));
         return;
-      }
-
-      function element(tag, className, text) {
-        const el = document.createElement(tag);
-        if (className) el.className = className;
-        if (text !== undefined) el.textContent = text;
-        return el;
       }
 
       grid.replaceChildren(...items.map(v => {
         const card = element("article", "card");
-        const badge = element("div", "badge", `${v.platform} · ${v.author || "Unknown"}`);
-        const title = element("h2", "title", v.title || "");
+        card.append(
+          element("div", "badge", `${v.platform} · ${v.author || "Unknown"}`),
+          element("h2", "title", v.title || ""),
+        );
         const stats = element("div", "stats");
         stats.append(...[
           `${fmt(v.views)} views`,
@@ -86,47 +138,120 @@
           `${fmt(v.likes)} likes`,
           new Date(v.published_at).toLocaleDateString("en-GB"),
         ].map(text => element("span", "", text)));
-        card.append(badge, title, stats);
-        try {
-          const url = new URL(v.url);
-          if (url.protocol === "https:") {
-            const link = element("a", "", "Open video →");
-            link.href = url.href;
-            link.target = "_blank";
-            link.rel = "noopener noreferrer";
-            card.append(link);
-          }
-        } catch { /* No link when the URL is invalid. */ }
+        card.append(stats);
+        const link = safeLink(v.url, "Open video →");
+        if (link) card.append(link);
         return card;
       }));
     }
+
+    // ---- Reviews ------------------------------------------------------
+    let allReviews = [];
+    let currentRPlatform = "All";
+
+    function renderReviews() {
+      const sortKey = document.getElementById("rsort").value;
+      const onlyReviews = document.getElementById("reviewsOnly").checked;
+      const items = allReviews
+        .filter(r => currentRPlatform === "All" || r.platform === currentRPlatform)
+        .filter(r => !onlyReviews || r.signal === "review")
+        .sort((a, b) => sortKey === "published_at"
+          ? new Date(b.published_at) - new Date(a.published_at)
+          : (b[sortKey] || 0) - (a[sortKey] || 0));
+
+      const grid = document.getElementById("rgrid");
+      if (!items.length) {
+        grid.replaceChildren(element("p", "empty",
+          "No London theatre reviews found for this filter yet."));
+        return;
+      }
+
+      grid.replaceChildren(...items.map(r => {
+        const card = element("article", "card");
+        const badge = element("div", "badge", `${r.platform} · ${r.author || "Unknown"}`);
+        if (r.signal === "review") badge.append(element("span", "tag", "review"));
+        card.append(badge, element("h2", "title", r.title || ""));
+        const stats = element("div", "stats");
+        stats.append(...[
+          new Date(r.published_at).toLocaleDateString("en-GB"),
+          `${fmt(r.likes)} likes`,
+          r.views ? `${fmt(r.views)} views` : null,
+        ].filter(Boolean).map(text => element("span", "", text)));
+        card.append(stats);
+        const link = safeLink(r.url, "Open post →");
+        if (link) card.append(link);
+        return card;
+      }));
+    }
+
+    // ---- Wiring -------------------------------------------------------
+    document.querySelectorAll(".tabs button").forEach(btn => {
+      btn.addEventListener("click", () => {
+        document.querySelectorAll(".tabs button").forEach(b => b.classList.remove("active"));
+        btn.classList.add("active");
+        const view = btn.dataset.view;
+        document.getElementById("view-videos").hidden = view !== "videos";
+        document.getElementById("view-reviews").hidden = view !== "reviews";
+        if (view === "reviews") {
+          document.getElementById("updated").textContent = reviewsMeta || "No reviews snapshot yet.";
+        } else {
+          document.getElementById("updated").textContent = videosMeta || "Loading latest 7-day snapshot...";
+        }
+      });
+    });
 
     document.querySelectorAll("button[data-platform]").forEach(btn => {
       btn.addEventListener("click", () => {
         document.querySelectorAll("button[data-platform]").forEach(b => b.classList.remove("active"));
         btn.classList.add("active");
         currentPlatform = btn.dataset.platform;
-        render();
+        renderVideos();
       });
     });
-    document.getElementById("sort").addEventListener("change", render);
+    document.getElementById("sort").addEventListener("change", renderVideos);
+
+    document.querySelectorAll("button[data-rplatform]").forEach(btn => {
+      btn.addEventListener("click", () => {
+        document.querySelectorAll("button[data-rplatform]").forEach(b => b.classList.remove("active"));
+        btn.classList.add("active");
+        currentRPlatform = btn.dataset.rplatform;
+        renderReviews();
+      });
+    });
+    document.getElementById("rsort").addEventListener("change", renderReviews);
+    document.getElementById("reviewsOnly").addEventListener("change", renderReviews);
+
+    let videosMeta = "";
+    let reviewsMeta = "";
 
     fetch("./data.json?t=" + Date.now())
       .then(r => r.json())
       .then(data => {
         allVideos = data.videos || [];
-        document.getElementById("updated").textContent =
-          `Updated ${new Date(data.updated_at).toLocaleString("en-GB")} · Tags: ${data.hashtags.map(t => "#" + t).join(" ")}`;
-        if (data.errors && data.errors.length) {
-          const warning = document.createElement("div");
-          warning.className = "warn";
-          warning.textContent = `Partial run warnings: ${data.errors.join(" | ")}`;
-          document.getElementById("errors").replaceChildren(warning);
-        }
-        render();
+        videosMeta = `Videos updated ${new Date(data.updated_at).toLocaleString("en-GB")} · last ${data.window_days} days`;
+        if (!document.getElementById("view-reviews").hidden) return;
+        document.getElementById("updated").textContent = videosMeta;
+        showWarnings("errors", data.errors);
+        renderVideos();
       })
       .catch(() => {
-        document.getElementById("updated").textContent = "No data.json yet. Trigger the GitHub Action once.";
+        videosMeta = "No video data yet. Trigger the GitHub Action once.";
+        document.getElementById("updated").textContent = videosMeta;
+      });
+
+    fetch("./reviews.json?t=" + Date.now())
+      .then(r => r.json())
+      .then(data => {
+        allReviews = data.reviews || [];
+        const counts = data.counts || {};
+        reviewsMeta = `Reviews updated ${new Date(data.updated_at).toLocaleString("en-GB")}`
+          + ` · last ${data.window_days} days · ${counts.TikTok || 0} TikTok, ${counts.Instagram || 0} Instagram`
+          + ` · ${counts.explicit || 0} explicit reviews`;
+        showWarnings("rerrors", data.errors);
+        renderReviews();
+      })
+      .catch(() => {
+        reviewsMeta = "No reviews snapshot yet.";
       });
   </script>
 </body>
