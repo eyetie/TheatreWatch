@@ -1,8 +1,10 @@
-name: Update Theatre Video Radar
+name: Update Theatre Radar
 
 on:
   schedule:
-    - cron: "0 7 * * 1"
+    # 07:17 UTC Monday. Moved off the hour: GitHub drops or delays top-of-hour
+    # scheduled runs under load (the 07:00 run on 28 Dec 2026 never fired).
+    - cron: "17 7 * * 1"
   workflow_dispatch:
     inputs:
       publish_only:
@@ -40,13 +42,21 @@ jobs:
           APIFY_TOKEN: ${{ secrets.APIFY_TOKEN }}
         run: python fetch_videos.py
 
-      - name: Commit updated data.json
+      # Separate script so a reviews failure cannot stop the videos snapshot.
+      - name: Fetch last 7 days of London theatre reviews
+        if: github.event_name != 'workflow_dispatch' || !inputs.publish_only
+        continue-on-error: true
+        env:
+          APIFY_TOKEN: ${{ secrets.APIFY_TOKEN }}
+        run: python fetch_reviews.py
+
+      - name: Commit updated snapshots
         if: github.event_name != 'workflow_dispatch' || !inputs.publish_only
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add docs/data.json
-          git diff --cached --quiet || (git commit -m "chore: update weekly theatre video radar" && git push)
+          git add docs
+          git diff --cached --quiet || (git commit -m "chore: update weekly theatre radar" && git push)
 
       - name: Upload site files
         uses: actions/upload-pages-artifact@v4
